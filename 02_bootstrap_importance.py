@@ -1,6 +1,6 @@
 """Step 2. Bootstrap permutation importance of each plasma protein.
 
-Input:  dPlasma_prot.csv
+Input:  Plasma_prot.csv
 Output: results/protein_importance_full.csv   one row per protein
         results/importance_matrix.npz         bootstrap x protein importance values
         results/bootstrap_metadata.json
