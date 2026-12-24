@@ -29,8 +29,7 @@ and builds an inflammation index from the top-ranked proteins.
 ## Input data
 
 The two input files are not distributed with this repository; see the data
-availability statement of the paper. Place them in `data/`. Their format is
-described in `data/README.md`.
+availability statement of the paper. Place them in `data/`.
 
 ## Running
 
@@ -53,7 +52,7 @@ values.
 
 ## Licence
 
-MIT. See `LICENSE`.
+All rights reserved. See 'LICENSE'.
 
 ## Contact
 
