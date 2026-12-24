@@ -1,0 +1,22 @@
+# Environment used for the analysis.
+#
+# Intel Mac or x86-64 Linux:
+#   conda env create -f environment.yml
+#
+# Apple Silicon Mac (Intel environment under Rosetta 2):
+#   CONDA_SUBDIR=osx-64 conda env create -f environment.yml
+#   conda activate doz-proteomics
+#   conda config --env --set subdir osx-64
+#   conda env config vars set ROSETTA_ADVERTISE_AVX=1
+#   conda deactivate
+#   conda activate doz-proteomics
+#
+# Then check it with:  python check_environment.py
+name: doz-proteomics
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
