@@ -52,7 +52,7 @@ values.
 
 ## Licence
 
-All rights reserved. See 'LICENSE'.
+All rights reserved. See `LICENSE`.
 
 ## Contact
 
