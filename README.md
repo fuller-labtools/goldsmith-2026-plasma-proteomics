@@ -12,9 +12,6 @@ of 78. The code tests whether the plasma proteome classifies the two groups,
 ranks the proteins that drive the classification, tests pathway enrichment,
 and builds an inflammation index from the top-ranked proteins.
 
-The scripts compute the values shown in each panel and write them as
-source-data tables (CSV). They do not draw figures.
-
 ## Contents
 
 | File | Purpose | Panels |
