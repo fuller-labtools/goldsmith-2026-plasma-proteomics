@@ -12,7 +12,7 @@ DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "results"            # outputs of steps 1 to 3
 SOURCE_DATA_DIR = ROOT / "source_data"    # tables written by steps 4 to 6
 
-PROTEOMICS_FILE = DATA_DIR / "Plasma_prot_Oli.csv"
+PROTEOMICS_FILE = DATA_DIR / "Plasma_prot.csv"
 WEIGHT_LOSS_FILE = DATA_DIR / "Weightloss_48.csv"
 
 SEED = 42
